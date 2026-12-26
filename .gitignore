@@ -6,3 +6,5 @@ AGENTS.md
 CLAUDE.md 
 package-lock.json
 /dist
+.vercel
+.env*
